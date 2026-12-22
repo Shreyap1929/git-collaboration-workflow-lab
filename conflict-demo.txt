@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 The project uses Git for version control.
+=======
+The project uses GitHub for collaborative development.
+>>>>>>> feature/conflict-update-b
